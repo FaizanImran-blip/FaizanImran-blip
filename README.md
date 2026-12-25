@@ -18,7 +18,19 @@
 <img src="https://raw.githubusercontent.com/FaizanImran-blip/FaizanImran-blip/output/github-snake-dark.svg" alt="GitHub Contribution Snake Animation" width="100%" />
 
 </div>
+<div align="center">
 
+  <h3>Connect With Me</h3>
+
+  <a href="https://www.linkedin.com/in/faizan-imran-b5403537a/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  &nbsp;
+  <a href="mailto:faizan.cpp@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+
+</div>
 ---
 
 <div align="center">
